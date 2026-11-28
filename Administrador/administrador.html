@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Hot Dogger - Administrador</title>
+    <link href="adminisatrador.css" rel="stylesheet" />
+  </head>
+  
+  <body>
+  <!--Contenedor que tiene toda la estructura de la paguina-->
+    <div class="layout">
+      
+      <!-- contiene toda la varra de navegasión junto al logotipo del negocio-->
+      <aside class="sidebar">
+      
+        <!--Imagen del logotipo-->
+        <img
+          class="logo-image"
+          src="Imagenes/Logotipo_del_chef_Hot_Doger.png"
+          alt="Logotipo de Hot Dogger"
+        />
+        
+        <!-- Contenedor de la vara de navegación-->
+        <nav class="nav">
+          <a aria-current="page" class="active" href="#">
+            Inicio / Panel Principal
+          </a>
+          
+          <!--Contenedor de la palabra modulos-->
+          <div class="nav-title">M&Oacute;DULOS</div>
+          
+          <!--Opsiones de la barra de navegasión-->
+          <a href="#"> Gesti&oacute;n de Usuarios </a>
+          <a href="#"> Gesti&oacute;n de Productos </a>
+          <a href="#"> Gesti&oacute;n de Inventario </a>
+          <a href="#"> Gesti&oacute;n de Pedidos </a>
+          <a href="#"> Gesti&oacute;n de Ventas </a>
+          <a href="#"> Gesti&oacute;n de Reportes </a>
+        </nav>
+        
+        <!--Boton de cerrar sesión en la varra de navegasión-->
+        <button class="logout" onclick="cerrarSesion()">
+          ⏻ Cerrar Sesi&oacute;n
+        </button>
+      </aside>
+      
+      <!--Contiene la estructura mas importante de la paguina-->
+      <main class="main">
+        
+        <!--Contiene el encavesado de la paguina el cual leda <la vienvenida al administrador-->
+        <header class="topbar">
+
+          <!--Contenedor que almacena el saludo al administrador-->
+          <div>
+            <h1>&iexcl;Hola, Administrador!</h1>
+            <p>Resumen general del negocio - Hot Dogger</p>
+          </div>
+
+          <div class="user">
+            <span> </span>
+            
+            <!--Contenerdor que almasena la imagen del administrador-->
+            <div class="avatar">
+              <img src="Imagenes/imagen_ejemplo_administrador.jpg" alt="Retrato del administrador">
+            </div>
+            
+            <!--Contenedor que almacena el tipo de usuario y su estado-->
+            <div>
+              <b> Administrador </b>
+              <small> ● Activo </small>
+            </div>
+          </div>
+        </header>
+        
+        <!--Contenedor que almacena el suvtitulo principal -->
+        <div class="breadcrumb">Inicio / Panel Principal</div>
+        
+        <!-- Contiene la sección de resumen del dia-->
+        <section class="kpis">
+
+          <!--Contenedor que almacena el resumen del dia del area de usuarios reguistrados-->
+          <div class="card kpi">
+            <div>
+              <h3>Usuarios registrados</h3>
+              <strong> 128 </strong>
+              <span class="up"> &uarr; 12% este mes </span>
+            </div>
+          </div>
+          <div class="card kpi">
+            <div>
+              <h3>Productos registrados</h3>
+              <strong> 86 </strong>
+              <span class="up"> &uarr; 8% este mes </span>
+            </div>
+          </div>
+          <div class="card kpi">
+            <div>
+              <h3>Inventario total</h3>
+              <strong> 1.245 </strong>
+              <span class="up"> &uarr; 15% este mes </span>
+            </div>
+          </div>
+          <div class="card kpi">
+            <div>
+              <h3>Pedidos del d&iacute;a</h3>
+              <strong> 68 </strong>
+              <span class="up"> &uarr; 20% vs ayer </span>
+            </div>
+          </div>
+          <div class="card kpi">
+            <div>
+              <h3>Ventas del d&iacute;a</h3>
+              <strong> $1.256.700 </strong>
+              <span class="up"> &uarr; 18% vs ayer </span>
+            </div>
+          </div>
+        </section>
+
+        <section class="grid">
+          <div class="card panel">
+            <div class="sales-head">
+              <div>
+                <h2>Resumen de ventas</h2>
+                <p id="period-caption">Ventas de la semana</p>
+              </div>
+              <div
+                aria-label="Periodo de ventas"
+                class="period-tabs"
+                role="tablist"
+              >
+                <button
+                  aria-selected="false"
+                  class="period-btn"
+                  data-period="day"
+                  role="tab"
+                  type="button"
+                >
+                  D&iacute;a
+                </button>
+                <button
+                  aria-selected="true"
+                  class="period-btn active"
+                  data-period="week"
+                  role="tab"
+                  type="button"
+                >
+                  Semana
+                </button>
+                <button
+                  aria-selected="false"
+                  class="period-btn"
+                  data-period="month"
+                  role="tab"
+                  type="button"
+                >
+                  Mes
+                </button>
+                <button
+                  aria-selected="false"
+                  class="period-btn"
+                  data-period="year"
+                  role="tab"
+                  type="button"
+                >
+                  A&ntilde;o
+                </button>
+              </div>
+            </div>
+            <div
+              aria-label="Gr&aacute;fica de ventas"
+              class="chart"
+              id="sales-chart"
+            ></div>
+            <div class="stats">
+              <div class="mini">
+                <small> Ventas del periodo </small>
+                <strong id="sales-total"> $6.350.000 </strong>
+              </div>
+              <div class="mini">
+                <small> Pedidos </small>
+                <strong id="sales-orders"> 342 </strong>
+              </div>
+              <div class="mini">
+                <small> Ticket promedio </small>
+                <strong id="sales-average"> $18.567 </strong>
+              </div>
+              <div class="mini">
+                <small> Clientes atendidos </small>
+                <strong id="sales-customers"> 518 </strong>
+              </div>
+            </div>
+          </div>
+          <div class="card panel">
+            <div class="head">Estado General</div>
+            <div class="body">
+              <div
+                aria-label="Gr&aacute;fico de pedidos: 61% entregados, 20% en preparaci&oacute;n, 12% pendientes y 7% cancelados"
+                class="donut"
+                role="img"
+              ></div>
+              <div class="legend">
+                <div class="legend-item">
+                  <span class="legend-swatch legend-delivered"> </span>
+                  <span> Entregados &mdash; 115 (61%) </span>
+                </div>
+                <div class="legend-item">
+                  <span class="legend-swatch legend-preparing"> </span>
+                  <span> En preparaci&oacute;n &mdash; 38 (20%) </span>
+                </div>
+                <div class="legend-item">
+                  <span class="legend-swatch legend-pending"> </span>
+                  <span> Pendientes &mdash; 22 (12%) </span>
+                </div>
+                <div class="legend-item">
+                  <span class="legend-swatch legend-cancelled"> </span>
+                  <span> Cancelados &mdash; 12 (7%) </span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card panel">
+            <div class="head">Alertas Importantes</div>
+
+            <div class="alert">
+              <strong class="danger"> Stock bajo </strong>
+              Salchicha Premium &mdash; quedan 15 unidades
+            </div>
+
+            <div class="alert">
+              <strong class="warning"> Pedidos atrasados </strong>
+              3 pedidos pendientes por m&aacute;s de 30 min
+            </div>
+
+            <div class="alert">
+              <strong class="info">
+                Inventario pr&oacute;ximo a agotarse
+              </strong>
+              5 productos con bajo inventario
+            </div>
+
+            <div class="body">
+              <button class="date">Ver todas las alertas &rarr;</button>
+            </div>
+          </div>
+        </section>
+
+        <section class="section">
+          <div class="section-head">Gestiones R&aacute;pidas</div>
+
+          <div class="quick-grid">
+            <div class="quick">
+              <div class="ico"></div>
+              <h3>Gesti&oacute;n de Usuarios</h3>
+              <p>Lista de usuarios</p>
+            </div>
+
+            <div class="quick">
+              <div class="ico"></div>
+              <h3>Gesti&oacute;n de Productos</h3>
+              <p>Cat&aacute;logo de productos</p>
+            </div>
+            
+            <div class="quick">
+              <div class="ico"></div>
+              <h3>Gesti&oacute;n de Inventario</h3>
+              <p>Inventario actual</p>
+            </div>
+            
+            <div class="quick">
+              <div class="ico"></div>
+              <h3>Gesti&oacute;n de Pedidos</h3>
+              <p>Pedidos activos</p>
+            </div>
+            
+            <div class="quick">
+              <div class="ico"></div>
+              <h3>Gesti&oacute;n de Reportes</h3>
+              <p>Reportes de ventas</p>
+            </div>
+          </div>
+        </section>
+        
+        <section class="performance">
+          <div class="perf">
+            <small> Ventas totales </small>
+            <strong> $28.450.700 </strong>
+            <span class="green-text"> &uarr; 22% </span>
+          </div>
+          
+          <div class="perf">
+            <small> Pedidos totales </small>
+            <strong> 1.285 </strong>
+            <span class="green-text"> &uarr; 18% </span>
+          </div>
+          
+          <div class="perf">
+            <small> Clientes nuevos </small>
+            <strong> 245 </strong>
+            <span class="green-text"> &uarr; 25% </span>
+          </div>
+          
+          <div class="perf">
+            <small> Producto m&aacute;s vendido </small>
+            <strong> Perro Especial </strong>
+            <span> 325 unidades </span>
+          </div>
+          
+          <div class="perf">
+            <small> Eficiencia de entrega </small>
+            <strong> 92% </strong>
+            <span class="green-text"> &uarr; 10% </span>
+          </div>
+          
+          <div class="perf">
+            <small> Utilidad estimada </small>
+            <strong> $8.745.200 </strong>
+            <span class="green-text"> &uarr; 20% </span>
+          </div>
+        </section>
+        
+        <footer>
+          <span>
+            &copy; 2026 Hot Dogger - Aplicativo de comida r&aacute;pida con
+            inventario integrado
+          </span>
+          <span> Sistema en l&iacute;nea | v1.0.0 </span>
+        </footer>
+      </main>
+    </div>
+  </body>
+</html>
