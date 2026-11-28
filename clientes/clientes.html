@@ -4,15 +4,15 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mi cuenta | Hotdoger</title>
-    <link rel="stylesheet" href="../index/css_index/estilos.css">
-    <link rel="stylesheet" href="css/clientes.css">
+    <link rel="stylesheet" href="../Index/estilos.css">
+    <link rel="stylesheet" href="clientes.css">
 </head>
 <body>
 
 <header>
     <nav class="navbar">
         <div class="logo">
-            <h1><a href="../index/index.html#inicio"><img src="../index/imagenes/logo.png" alt="Hotdoger - Sabor que te hace volver"></a></h1>
+            <h1><a href="../Index/index.html#inicio">HOTDOGER<span>.</span></a></h1>
         </div>
         <ul class="nav-links">
             <li><a href="#mi-cuenta" class="activo">mi cuenta</a></li>
@@ -20,7 +20,7 @@
             <li><a href="#promociones">combos</a></li>
             <li><a href="#historial">mis pedidos</a></li>
             <li><a href="#pedido">mi pedido (<span id="contador">0</span>)</a></li>
-            <li><a href="iniciar_sesion.html">cerrar sesión</a></li>
+            <li><a href="../Index/index.html">cerrar sesión</a></li>
         </ul>
     </nav>
 </header>
@@ -45,8 +45,8 @@
         </div>
         <div class="dato">
             <h4>80</h4>
-            <h3>Puntos para tu premio</h3>
-            <div class="barra"><div class="barra-avance"></div></div>
+            <h3>Puntos que te faltan</h3>
+            <div class="barra"><div class="barra-avance" style="width:60%"></div></div>
             <p>A 200 puntos, un perro caliente gratis.</p>
         </div>
     </div>
@@ -61,21 +61,21 @@
 
     <div class="menu-productos">
         <div class="producto">
-            <img src="../index/imagenes/hamburguesa 1.png" alt="Hamburguesa clásica">
+            <img src="../Index/imagenes/hamburguesa 1.png" alt="Hamburguesa clásica">
             <h3>Hamburguesa clásica</h3>
             <p>Carne artesanal, queso, tomate, lechuga y cebolla caramelizada.</p>
             <h4>$8.000</h4>
             <button class="btn-agregar" data-nombre="Hamburguesa clásica" data-precio="8000">AGREGAR</button>
         </div>
         <div class="producto">
-            <img src="../index/imagenes/perro.png" alt="Perro caliente">
+            <img src="../Index/imagenes/perro.png" alt="Perro caliente">
             <h3>Perro caliente</h3>
             <p>Salchicha Porchi, queso, papa ripio y cebolla.</p>
             <h4>$8.000</h4>
             <button class="btn-agregar" data-nombre="Perro caliente" data-precio="8000">AGREGAR</button>
         </div>
         <div class="producto">
-            <img src="../index/imagenes/salchipapa.png" alt="Salchipapa">
+            <img src="../Index/imagenes/salchipapa.png" alt="Salchipapa">
             <h3>Salchipapa</h3>
             <p>Papas, salchicha, queso gratinado y maicitos.</p>
             <h4>$15.000</h4>
@@ -125,7 +125,7 @@
         <p class="total">Total: <span id="total">$0</span></p>
         <div class="acciones-pedido">
             <button id="vaciar" class="btn-secundario">VACIAR PEDIDO</button>
-            <a id="enviar" href="https://wa.me/" target="_blank" class="btn-principal">PEDIR POR WHATSAPP</a>
+            <a id="enviar" href="#" target="_blank" rel="noopener" class="btn-principal">PEDIR POR WHATSAPP</a>
         </div>
     </div>
 </section>
@@ -177,17 +177,17 @@
 
 <footer>
     <div class="footer-contenido">
-        <img src="../index/imagenes/logo.png" alt="Hotdoger" class="footer-logo">
+        <h2>HOTDOGER<span>.</span></h2>
         <p>Que no te lo cuenten, ven y disfruta.</p>
         <div class="footer-redes">
             <a href="https://www.instagram.com/hotdoger_iba/" target="_blank">Instagram</a>
-            <a href="../index/index.html#contacto">Contacto</a>
+            <a href="../Index/index.html#contacto">Contacto</a>
             <a href="#mi-cuenta">Volver arriba</a>
         </div>
         <p class="copyright">© 2026 Hotdoger. Todos los derechos reservados.</p>
     </div>
 </footer>
 
-<script src="js/pedido.js"></script>
+<script src="pedido.js"></script>
 </body>
 </html>
