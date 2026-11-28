@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#151515">
+  <title>Acceso administrador | Hot Dogger</title>
+  <link rel="stylesheet" href="login_administrador.css">
+</head>
+
+<body>
+  <main class="login-shell">
+    
+    <section class="brand-panel" aria-label="Hot Dogger">
+      
+      <div class="brand-glow" aria-hidden="true"></div>
+      <img class="brand-logo" src="Imagenes/Logotipo_del_chef_Hot_Doger.png" alt="Hot Dogger. Sabor que te hace volver">
+      
+      <div class="brand-copy">
+        <p class="eyebrow">PORTAL DE ADMINISTRACIÓN</p>
+        <h1>Tu negocio,<br><span>bajo control.</span></h1>
+        <p class="brand-description">Administra pedidos, productos e inventario desde un solo lugar.</p>
+      </div>
+      
+      <div class="brand-footer"><span class="status-dot" aria-hidden="true"></span> Plataforma de administración</div>
+      
+    </section>
+    
+    <section class="form-panel" aria-labelledby="login-title">
+      <div class="mobile-brand">
+        <img src="hot_dogger_logo.png" alt="Hot Dogger. Sabor que te hace volver">
+      </div>
+      <div class="form-content">
+        <p class="eyebrow form-eyebrow">ACCESO SEGURO</p>
+        <h2 id="login-title">Bienvenido</h2>
+        <p class="form-intro">Ingresa con tu cuenta de administrador para continuar.</p>
+        
+        
+        
+        <form id="login-form" action="administrador.html" method="get">
+          
+          <div class="field">
+            <label for="email">Correo electrónico</label>
+            <input id="email" name="email" type="email" placeholder="admin@hotdogger.com" autocomplete="username" inputmode="email" required>
+          </div>
+          
+          <div class="field">
+            <label for="password">Contraseña</label>
+            
+            <div class="password-wrap">
+              
+              <input id="password" name="password" type="password" placeholder="Escribe tu contraseña" autocomplete="current-password" required>
+              
+              <button class="password-toggle" id="toggle-password" type="button" aria-label="Mostrar contraseña" aria-pressed="false">
+                <svg class="eye-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 12s3.4-6 9.5-6 9.5 6 9.5 6-3.4 6-9.5 6-9.5-6-9.5-6Z"/><circle cx="12" cy="12" r="2.7"/></svg>
+              </button>
+              
+            </div>
+            
+          </div>
+          
+          <div class="form-options">
+            <label class="remember"><input type="checkbox" name="remember"> <span>Recordarme en este equipo</span></label>
+            <a class="forgot-link" href="#" id="forgot-link">¿Olvidaste tu contraseña?</a>
+          </div>
+          
+          <button class="submit-button" type="submit">Iniciar sesión <span aria-hidden="true">→</span></button>
+          <p class="form-message" id="form-message" role="status" aria-live="polite"></p>
+        </form>
+        
+        <div class="security-note">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 5 6v5c0 4.5 2.9 8.1 7 10 4.1-1.9 7-5.5 7-10V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></svg>
+          <span>Acceso exclusivo para personal autorizado.</span>
+        </div>
+        
+        <p class="demo-note">Vista de demostración. La autenticación debe conectarse al sistema del negocio.</p>
+      </div>
+      
+      <footer class="page-footer">© 2026 Hot Dogger <span>·</span> Panel de administración</footer>
+    </section>
+  </main>
+
+</body>
+</html>
