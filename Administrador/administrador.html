@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta content="width=device-width, initial-scale=1.0" name="viewport" />
     <title>Hot Dogger - Administrador</title>
-    <link href="adminisatrador.css" rel="stylesheet" />
+    <link href="administrador.css" rel="stylesheet" />
   </head>
   
   <body>
@@ -40,7 +40,12 @@
         </nav>
         
         <!--Boton de cerrar sesión en la varra de navegasión-->
-        <button class="logout" onclick="cerrarSesion()">
+        <form class="logout-form" action="../Index/index.html" method="get">
+          <button class="logout" type="submit">
+            ⏻ Cerrar Sesi&oacute;n
+          </button>
+        </form>
+        <button class="logout" type="button" id="logout-btn">
           ⏻ Cerrar Sesi&oacute;n
         </button>
       </aside>
@@ -119,75 +124,93 @@
 
         <section class="grid">
           <div class="card panel">
+          <input class="periodo-radio" type="radio" name="periodo" id="p-day">
+          <input class="periodo-radio" type="radio" name="periodo" id="p-week" checked>
+          <input class="periodo-radio" type="radio" name="periodo" id="p-month">
+          <input class="periodo-radio" type="radio" name="periodo" id="p-year">
             <div class="sales-head">
               <div>
                 <h2>Resumen de ventas</h2>
-                <p id="period-caption">Ventas de la semana</p>
               </div>
-              <div
-                aria-label="Periodo de ventas"
-                class="period-tabs"
-                role="tablist"
-              >
-                <button
-                  aria-selected="false"
-                  class="period-btn"
-                  data-period="day"
-                  role="tab"
-                  type="button"
-                >
-                  D&iacute;a
-                </button>
-                <button
-                  aria-selected="true"
-                  class="period-btn active"
-                  data-period="week"
-                  role="tab"
-                  type="button"
-                >
-                  Semana
-                </button>
-                <button
-                  aria-selected="false"
-                  class="period-btn"
-                  data-period="month"
-                  role="tab"
-                  type="button"
-                >
-                  Mes
-                </button>
-                <button
-                  aria-selected="false"
-                  class="period-btn"
-                  data-period="year"
-                  role="tab"
-                  type="button"
-                >
-                  A&ntilde;o
-                </button>
+              <div aria-label="Periodo de ventas" class="period-tabs">
+                <label class="period-btn" for="p-day">Día</label>
+                <label class="period-btn" for="p-week">Semana</label>
+                <label class="period-btn" for="p-month">Mes</label>
+                <label class="period-btn" for="p-year">Año</label>
               </div>
             </div>
-            <div
-              aria-label="Gr&aacute;fica de ventas"
-              class="chart"
-              id="sales-chart"
-            ></div>
-            <div class="stats">
-              <div class="mini">
-                <small> Ventas del periodo </small>
-                <strong id="sales-total"> $6.350.000 </strong>
+            <div class="vista vista-day">
+              <p class="sales-caption">Ventas del día</p>
+              <div class="chart" role="img" aria-label="Gráfica de ventas">
+              <div class="bar" style="height:20%" title="8a: $60.000"><b>60k</b><span>8a</span></div>
+              <div class="bar" style="height:37%" title="10a: $110.000"><b>110k</b><span>10a</span></div>
+              <div class="bar" style="height:87%" title="12p: $260.000"><b>260k</b><span>12p</span></div>
+              <div class="bar" style="height:60%" title="2p: $180.000"><b>180k</b><span>2p</span></div>
+              <div class="bar" style="height:70%" title="4p: $210.000"><b>210k</b><span>4p</span></div>
+              <div class="bar" style="height:100%" title="6p: $300.000"><b>300k</b><span>6p</span></div>
+              <div class="bar" style="height:46%" title="8p: $136.700"><b>137k</b><span>8p</span></div>
               </div>
-              <div class="mini">
-                <small> Pedidos </small>
-                <strong id="sales-orders"> 342 </strong>
+              <div class="stats">
+                <div class="mini"><small>Ventas del periodo</small><strong>$1.256.700</strong></div>
+                <div class="mini"><small>Pedidos</small><strong>68</strong></div>
+                <div class="mini"><small>Ticket promedio</small><strong>$18.481</strong></div>
+                <div class="mini"><small>Clientes atendidos</small><strong>61</strong></div>
               </div>
-              <div class="mini">
-                <small> Ticket promedio </small>
-                <strong id="sales-average"> $18.567 </strong>
+            </div>
+            <div class="vista vista-week">
+              <p class="sales-caption">Ventas de la semana</p>
+              <div class="chart" role="img" aria-label="Gráfica de ventas">
+              <div class="bar" style="height:54%" title="Lun: $780.000"><b>780k</b><span>Lun</span></div>
+              <div class="bar" style="height:57%" title="Mar: $820.000"><b>820k</b><span>Mar</span></div>
+              <div class="bar" style="height:62%" title="Mié: $900.000"><b>900k</b><span>Mié</span></div>
+              <div class="bar" style="height:66%" title="Jue: $950.000"><b>950k</b><span>Jue</span></div>
+              <div class="bar" style="height:86%" title="Vie: $1.250.000"><b>1,2M</b><span>Vie</span></div>
+              <div class="bar" style="height:100%" title="Sáb: $1.450.000"><b>1,4M</b><span>Sáb</span></div>
+              <div class="bar" style="height:14%" title="Dom: $200.000"><b>200k</b><span>Dom</span></div>
               </div>
-              <div class="mini">
-                <small> Clientes atendidos </small>
-                <strong id="sales-customers"> 518 </strong>
+              <div class="stats">
+                <div class="mini"><small>Ventas del periodo</small><strong>$6.350.000</strong></div>
+                <div class="mini"><small>Pedidos</small><strong>342</strong></div>
+                <div class="mini"><small>Ticket promedio</small><strong>$18.567</strong></div>
+                <div class="mini"><small>Clientes atendidos</small><strong>518</strong></div>
+              </div>
+            </div>
+            <div class="vista vista-month">
+              <p class="sales-caption">Ventas del mes</p>
+              <div class="chart" role="img" aria-label="Gráfica de ventas">
+              <div class="bar" style="height:85%" title="Sem 1: $6.200.000"><b>6,2M</b><span>Sem 1</span></div>
+              <div class="bar" style="height:93%" title="Sem 2: $6.800.000"><b>6,8M</b><span>Sem 2</span></div>
+              <div class="bar" style="height:97%" title="Sem 3: $7.100.000"><b>7,1M</b><span>Sem 3</span></div>
+              <div class="bar" style="height:100%" title="Sem 4: $7.300.000"><b>7,3M</b><span>Sem 4</span></div>
+              </div>
+              <div class="stats">
+                <div class="mini"><small>Ventas del periodo</small><strong>$27.400.000</strong></div>
+                <div class="mini"><small>Pedidos</small><strong>1.480</strong></div>
+                <div class="mini"><small>Ticket promedio</small><strong>$18.514</strong></div>
+                <div class="mini"><small>Clientes atendidos</small><strong>1.920</strong></div>
+              </div>
+            </div>
+            <div class="vista vista-year">
+              <p class="sales-caption">Ventas del año</p>
+              <div class="chart" role="img" aria-label="Gráfica de ventas">
+              <div class="bar" style="height:64%" title="Ene: $21.000.000"><b>21,0M</b><span>Ene</span></div>
+              <div class="bar" style="height:68%" title="Feb: $22.500.000"><b>22,5M</b><span>Feb</span></div>
+              <div class="bar" style="height:73%" title="Mar: $24.000.000"><b>24,0M</b><span>Mar</span></div>
+              <div class="bar" style="height:70%" title="Abr: $23.000.000"><b>23,0M</b><span>Abr</span></div>
+              <div class="bar" style="height:77%" title="May: $25.500.000"><b>25,5M</b><span>May</span></div>
+              <div class="bar" style="height:79%" title="Jun: $26.000.000"><b>26,0M</b><span>Jun</span></div>
+              <div class="bar" style="height:83%" title="Jul: $27.500.000"><b>27,5M</b><span>Jul</span></div>
+              <div class="bar" style="height:81%" title="Ago: $26.800.000"><b>26,8M</b><span>Ago</span></div>
+              <div class="bar" style="height:85%" title="Sep: $28.000.000"><b>28,0M</b><span>Sep</span></div>
+              <div class="bar" style="height:89%" title="Oct: $29.500.000"><b>29,5M</b><span>Oct</span></div>
+              <div class="bar" style="height:91%" title="Nov: $30.000.000"><b>30,0M</b><span>Nov</span></div>
+              <div class="bar" style="height:100%" title="Dic: $33.000.000"><b>33,0M</b><span>Dic</span></div>
+              </div>
+              <div class="stats">
+                <div class="mini"><small>Ventas del periodo</small><strong>$316.800.000</strong></div>
+                <div class="mini"><small>Pedidos</small><strong>15.200</strong></div>
+                <div class="mini"><small>Ticket promedio</small><strong>$20.842</strong></div>
+                <div class="mini"><small>Clientes atendidos</small><strong>9.800</strong></div>
               </div>
             </div>
           </div>
@@ -329,5 +352,6 @@
         </footer>
       </main>
     </div>
+    <script src="administrador.js"></script>
   </body>
 </html>

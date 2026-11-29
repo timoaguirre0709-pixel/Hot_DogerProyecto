@@ -28,7 +28,7 @@
     
     <section class="form-panel" aria-labelledby="login-title">
       <div class="mobile-brand">
-        <img src="hot_dogger_logo.png" alt="Hot Dogger. Sabor que te hace volver">
+        <img src="Imagenes/Logotipo_del_chef_Hot_Doger.png" alt="Hot Dogger. Sabor que te hace volver">
       </div>
       <div class="form-content">
         <p class="eyebrow form-eyebrow">ACCESO SEGURO</p>
@@ -37,11 +37,11 @@
         
         
         
-        <form id="login-form" action="administrador.html" method="get">
+        <form id="login-form" action="administrador.html" method="post" novalidate>
           
           <div class="field">
             <label for="email">Correo electrónico</label>
-            <input id="email" name="email" type="email" placeholder="admin@hotdogger.com" autocomplete="username" inputmode="email" required>
+            <input id="email" type="email" placeholder="admin@hotdogger.com" autocomplete="username" inputmode="email" required>
           </div>
           
           <div class="field">
@@ -49,23 +49,18 @@
             
             <div class="password-wrap">
               
-              <input id="password" name="password" type="password" placeholder="Escribe tu contraseña" autocomplete="current-password" required>
-              
-              <button class="password-toggle" id="toggle-password" type="button" aria-label="Mostrar contraseña" aria-pressed="false">
-                <svg class="eye-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 12s3.4-6 9.5-6 9.5 6 9.5 6-3.4 6-9.5 6-9.5-6-9.5-6Z"/><circle cx="12" cy="12" r="2.7"/></svg>
-              </button>
+              <input id="password" type="password" placeholder="Escribe tu contraseña" autocomplete="current-password" required>
               
             </div>
             
           </div>
           
           <div class="form-options">
-            <label class="remember"><input type="checkbox" name="remember"> <span>Recordarme en este equipo</span></label>
-            <a class="forgot-link" href="#" id="forgot-link">¿Olvidaste tu contraseña?</a>
+            <label class="remember"><input type="checkbox"> <span>Recordarme en este equipo</span></label>
+            <a class="forgot-link" href="../Index/index.html#contacto">¿Olvidaste tu contraseña?</a>
           </div>
           
           <button class="submit-button" type="submit">Iniciar sesión <span aria-hidden="true">→</span></button>
-          <p class="form-message" id="form-message" role="status" aria-live="polite"></p>
         </form>
         
         <div class="security-note">
@@ -74,11 +69,13 @@
         </div>
         
         <p class="demo-note">Vista de demostración. La autenticación debe conectarse al sistema del negocio.</p>
+        <p class="demo-note"><a class="forgot-link" href="../Index/index.html">← Volver al inicio</a> &nbsp;·&nbsp; <a class="forgot-link" href="../clientes/iniciar_sesion.html">Soy cliente</a></p>
       </div>
       
       <footer class="page-footer">© 2026 Hot Dogger <span>·</span> Panel de administración</footer>
     </section>
   </main>
 
+  <script src="login_administrador.js"></script>
 </body>
 </html>

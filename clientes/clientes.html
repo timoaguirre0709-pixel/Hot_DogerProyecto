@@ -19,7 +19,7 @@
             <li><a href="#menu">menú</a></li>
             <li><a href="#promociones">combos</a></li>
             <li><a href="#historial">mis pedidos</a></li>
-            <li><a href="#pedido">pedir</a></li>
+            <li><a href="#pedido">mi pedido (<span id="contador">0</span>)</a></li>
             <li><a href="../Index/index.html">cerrar sesión</a></li>
         </ul>
     </nav>
@@ -120,7 +120,15 @@
         <p>Escríbenos por WhatsApp con lo que quieras pedir y te lo confirmamos.</p>
     </div>
 
-    <a href="https://wa.me/?text=Hola%20Hotdoger,%20quiero%20hacer%20un%20pedido" target="_blank" rel="noopener" class="btn-principal">PEDIR POR WHATSAPP</a>
+    <div class="carrito">
+        <p id="vacio" class="vacio">Aún no has agregado nada. ¡Elige algo del menú!</p>
+        <ul id="lista-pedido"></ul>
+        <p class="total">Total: <span id="total">$0</span></p>
+        <div class="acciones-pedido">
+            <button id="vaciar" class="btn-secundario">VACIAR PEDIDO</button>
+            <a id="enviar" href="#" target="_blank" rel="noopener" class="btn-principal">PEDIR POR WHATSAPP</a>
+        </div>
+    </div>
 </section>
 
 <section id="beneficios-clientes">
@@ -181,5 +189,6 @@
     </div>
 </footer>
 
+<script src="pedido.js"></script>
 </body>
 </html>

@@ -923,3 +923,25 @@ footer {
 .stats .mini {
   border-color: #3b3936;
 }
+
+/* ---- Pestañas de periodo sin JavaScript (radio + :has) ---- */
+.periodo-radio { position: absolute; opacity: 0; pointer-events: none; }
+.period-btn { display: inline-block; user-select: none; }
+.vista { display: none; }
+.vista-week { display: block; }
+.panel:has(.periodo-radio:not(#p-week):checked) .vista-week { display: none; }
+.panel:has(#p-day:checked) .vista-day,
+.panel:has(#p-month:checked) .vista-month,
+.panel:has(#p-year:checked) .vista-year { display: block; }
+.panel:has(#p-day:checked) label[for="p-day"],
+.panel:has(#p-week:checked) label[for="p-week"],
+.panel:has(#p-month:checked) label[for="p-month"],
+.panel:has(#p-year:checked) label[for="p-year"] {
+  background: #36322e;
+  color: #ff9a3d;
+  box-shadow: 0 1px 4px #0008;
+}
+.panel:has(.periodo-radio:focus-visible) .period-tabs { outline: 2px solid #ff9a3d; outline-offset: 2px; }
+.sales-caption { font-size: 11px; color: #b5b1ac; margin: 12px 17px 0; }
+.logout-form { margin-top: auto; }
+.logout-form .logout { margin-top: 0; }
