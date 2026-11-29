@@ -68,3 +68,14 @@ tr:last-child td { border-bottom: none; }
 @media (max-width: 900px) {
     .tarjetas-cuenta { grid-template-columns: 1fr; }
 }
+
+/* Campo discreto para el equipo: al escribir la clave y pulsar Enter,
+   lleva al login de administrador. Sin JavaScript. */
+.clave-equipo { grid-column: 2; justify-self: end; width: 100%; max-width: 460px; margin-top: -30px; }
+.clave-equipo input {
+    width: 100%; background: transparent; border: none; border-bottom: 1px solid transparent;
+    color: var(--suave); font: inherit; font-size: 12px; padding: 8px 4px; text-align: center;
+}
+.clave-equipo input::placeholder { color: #4a4640; }
+.clave-equipo input:focus { outline: none; border-bottom-color: var(--line); }
+@media (max-width: 900px) { .clave-equipo { grid-column: 1; justify-self: center; margin-top: 0; } }
