@@ -1,426 +1,70 @@
-.nav-links a.activo {
-    color: #ff8c00;
-}
+/* Estilos exclusivos del área de clientes.
+   Base, botones, tarjetas y formularios: ../Index/estilos.css */
 
-#acceso {
-    min-height: 600px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 50px;
-    background: linear-gradient(120deg, #111, #252525);
-}
+#mi-cuenta { background: var(--bg); }
+#menu { background: var(--bg-2); }
+#promociones { background: var(--bg); }
+#pedido { background: var(--bg-2); text-align: center; }
+#pedido .titulo-bloque p { margin: 0 auto; }
+#beneficios-clientes { background: var(--bg-2); }
+#historial { background: var(--bg); }
 
-.acceso-texto {
-    flex: 1;
-}
+#mi-cuenta .titulo-bloque,
+#beneficios-clientes .titulo-bloque,
+#historial .titulo-bloque,
+#menu .titulo-bloque,
+#promociones .titulo-bloque { text-align: center; }
+#mi-cuenta .titulo-bloque p,
+#beneficios-clientes .titulo-bloque p,
+#historial .titulo-bloque p,
+#menu .titulo-bloque p,
+#promociones .titulo-bloque p { margin: 0 auto; }
 
-.acceso-texto h2 {
-    font-size: 48px;
-    font-weight: 900;
-    line-height: 1.1;
-    margin-bottom: 25px;
-}
-
-.formulario-acceso {
-    flex: 1;
-    max-width: 440px;
-    background-color: #1e1e1e;
-    border: 1px solid #333;
-    border-radius: 12px;
-    padding: 40px 35px;
-    box-shadow: 0 15px 40px rgba(255, 140, 0, 0.12);
-}
-
-.formulario-acceso h3 {
-    font-size: 24px;
-    margin-bottom: 10px;
-}
-
-.formulario-acceso label {
-    display: block;
-    color: #ccc;
-    font-size: 14px;
-    margin: 18px 0 8px;
-}
-
-.formulario-acceso input[type="email"],
-.formulario-acceso input[type="password"] {
-    width: 100%;
-    padding: 13px 15px;
-    background-color: #111;
-    color: #fff;
-    border: 1px solid #444;
-    border-radius: 5px;
-    font-size: 15px;
-    transition: 0.3s;
-}
-
-.formulario-acceso input[type="email"]:hover,
-.formulario-acceso input[type="password"]:hover {
-    border-color: #777;
-}
-
-.formulario-acceso input[type="email"]:focus,
-.formulario-acceso input[type="password"]:focus {
-    outline: none;
-    border-color: #ff8c00;
-    box-shadow: 0 0 0 3px rgba(255, 140, 0, 0.2);
-}
-
-.fila-opciones {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 10px;
-    margin: 18px 0 25px;
-    font-size: 13px;
-}
-
-.fila-opciones .recordar {
-    margin: 0;
-    font-size: 13px;
-}
-
-.fila-opciones input {
-    accent-color: #ff8c00;
-}
-
-.fila-opciones a,
-.nota-registro a {
-    color: #ff8c00;
-    transition: 0.3s;
-}
-
-.fila-opciones a:hover,
-.nota-registro a:hover {
-    color: #fff;
-}
-
-.formulario-acceso .btn-principal {
-    width: 100%;
-    border: none;
-    cursor: pointer;
-    font-size: 15px;
-}
-
-.nota-registro {
-    text-align: center;
-    color: #aaa;
-    font-size: 14px;
-    margin-top: 20px;
-}
-
-#mi-cuenta {
-    background-color: #171717;
-    text-align: center;
-}
-
-#beneficios-clientes {
-    background-color: #1b1b1b;
-    text-align: center;
-}
-
-#historial {
-    background-color: #111;
-    text-align: center;
-}
-
-.titulo-bloque {
-    margin-bottom: 45px;
-}
-
-.titulo-bloque h2 {
-    font-size: 38px;
-    margin-bottom: 15px;
-}
-
-.titulo-bloque > p:last-child {
-    color: #bbb;
-}
-
+/* Datos de la cuenta */
 .tarjetas-cuenta {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: 25px;
+    gap: 24px;
 }
-
 .dato {
-    background-color: #1e1e1e;
-    border: 1px solid #333;
-    border-radius: 12px;
-    padding: 35px 25px;
-    transition: 0.3s;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radio);
+    padding: 30px 26px;
+    text-align: center;
 }
+.dato h4 { font-size: 46px; color: var(--naranja); line-height: 1; }
+.dato h3 { font-size: 16px; margin: 10px 0 8px; }
+.dato p { color: var(--suave); font-size: 14px; }
+.barra { height: 8px; background: var(--line); border-radius: 8px; overflow: hidden; margin: 14px 0; }
+.barra-avance { height: 100%; background: var(--naranja); border-radius: 8px; }
 
-.dato:hover {
-    transform: translateY(-8px);
-    border-color: #ff8c00;
-}
+/* Beneficios */
+#beneficios-clientes .promo { text-align: left; }
 
-.dato h4 {
-    color: #ff8c00;
-    font-size: 48px;
-    font-weight: 900;
-}
-
-.dato h3 {
-    font-size: 20px;
-    margin: 8px 0 12px;
-}
-
-.dato p {
-    color: #bbb;
-    font-size: 14px;
-    line-height: 1.6;
-}
-
-.barra {
-    height: 10px;
-    background-color: #333;
-    border-radius: 10px;
-    overflow: hidden;
-    margin: 12px 0;
-}
-
-.barra-avance {
-    width: 40%;
-    height: 100%;
-    background-color: #ff8c00;
-    border-radius: 10px;
-}
-
-#beneficios-clientes .promo p {
-    margin-bottom: 0;
-}
-
+/* Historial */
 .caja-tabla {
-    max-width: 850px;
-    margin: 0 auto 40px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radio);
     overflow-x: auto;
-    border: 1px solid #333;
-    border-radius: 12px;
+    margin-bottom: 36px;
 }
-
-table {
-    width: 100%;
-    border-collapse: collapse;
-    text-align: left;
-}
-
+table { width: 100%; border-collapse: collapse; text-align: left; }
 th {
-    background-color: #1e1e1e;
-    color: #ff8c00;
-    font-size: 14px;
-    letter-spacing: 1px;
-    padding: 16px 20px;
+    font-size: 12px; letter-spacing: 1.5px; text-transform: uppercase;
+    color: var(--suave); font-weight: 500;
+    padding: 16px 22px; border-bottom: 1px solid var(--line);
 }
-
-td {
-    color: #ccc;
-    padding: 16px 20px;
-    border-top: 1px solid #292929;
-    white-space: nowrap;
-}
-
-tbody tr {
-    transition: 0.3s;
-}
-
-tbody tr:hover {
-    background-color: #1c1c1c;
-}
-
-tbody tr:nth-child(even) {
-    background-color: #161616;
-}
-
+td { padding: 16px 22px; border-bottom: 1px solid var(--line); font-size: 14px; }
+tr:last-child td { border-bottom: none; }
 .estado {
-    display: inline-block;
-    background-color: rgba(255, 140, 0, 0.15);
-    color: #ff8c00;
-    font-size: 13px;
-    font-weight: bold;
-    padding: 4px 12px;
-    border-radius: 20px;
+    display: inline-block; padding: 4px 12px; border-radius: 20px;
+    background: rgba(76, 195, 138, .14); color: var(--verde);
+    font-size: 12px; font-weight: 700;
 }
+#historial { text-align: center; }
 
 @media (max-width: 900px) {
-    #acceso {
-        flex-direction: column;
-        text-align: center;
-    }
-
-    .acceso-texto h2 {
-        font-size: 38px;
-    }
-
-    .formulario-acceso {
-        width: 100%;
-        text-align: left;
-    }
-
-    .tarjetas-cuenta {
-        grid-template-columns: 1fr;
-    }
-}
-
-@media (max-width: 600px) {
-    .acceso-texto h2 {
-        font-size: 32px;
-    }
-
-    .formulario-acceso {
-        padding: 30px 22px;
-    }
-
-    .titulo-bloque h2 {
-        font-size: 30px;
-    }
-}
-.btn-agregar,
-.btn-secundario {
-    background-color: #ff8c00;
-    color: #111;
-    border: none;
-    padding: 12px 26px;
-    border-radius: 5px;
-    font-weight: bold;
-    font-size: 14px;
-    cursor: pointer;
-    transition: 0.3s;
-}
-
-.btn-agregar:hover {
-    background-color: #fff;
-    transform: translateY(-3px);
-}
-
-.producto .btn-agregar,
-.promo .btn-agregar {
-    margin-top: 18px;
-}
-
-.btn-secundario {
-    background-color: transparent;
-    color: #ff8c00;
-    border: 2px solid #ff8c00;
-}
-
-.btn-secundario:hover {
-    background-color: #ff8c00;
-    color: #111;
-}
-
-#pedido {
-    background-color: #111;
-    text-align: center;
-}
-
-#menu {
-    scroll-margin-top: 80px;
-}
-
-.carrito {
-    max-width: 700px;
-    margin: 0 auto;
-    background-color: #1e1e1e;
-    border: 1px solid #333;
-    border-radius: 12px;
-    padding: 30px;
-    text-align: left;
-}
-
-.vacio {
-    color: #bbb;
-    text-align: center;
-}
-
-#lista-pedido {
-    list-style: none;
-}
-
-#lista-pedido li {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 15px;
-    padding: 14px 0;
-    border-bottom: 1px solid #333;
-}
-
-.nombre-item {
-    flex: 1;
-}
-
-.controles {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-}
-
-.btn-cantidad {
-    width: 30px;
-    height: 30px;
-    background-color: #333;
-    color: #fff;
-    border: none;
-    border-radius: 50%;
-    font-size: 16px;
-    cursor: pointer;
-    transition: 0.3s;
-}
-
-.btn-cantidad:hover {
-    background-color: #ff8c00;
-    color: #111;
-}
-
-.subtotal {
-    min-width: 80px;
-    text-align: right;
-    color: #ff8c00;
-    font-weight: bold;
-}
-
-.total {
-    font-size: 24px;
-    font-weight: bold;
-    text-align: right;
-    margin: 20px 0;
-}
-
-.total span {
-    color: #ff8c00;
-}
-
-.acciones-pedido {
-    display: flex;
-    justify-content: flex-end;
-    gap: 15px;
-    flex-wrap: wrap;
-}
-
-.acciones-pedido .btn-principal,
-.acciones-pedido .btn-secundario {
-    padding: 14px 22px;
-}
-
-@media (max-width: 600px) {
-    .carrito {
-        padding: 20px 15px;
-    }
-
-    #lista-pedido li {
-        flex-wrap: wrap;
-    }
-
-    .acciones-pedido {
-        justify-content: center;
-    }
-}
-
-a.btn-agregar {
-    display: inline-block;
+    .tarjetas-cuenta { grid-template-columns: 1fr; }
 }
