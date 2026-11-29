@@ -4,6 +4,7 @@
     <meta charset="utf-8" />
     <meta content="width=device-width, initial-scale=1.0" name="viewport" />
     <title>Hot Dogger - Administrador</title>
+    <link href="../Index/estilos.css" rel="stylesheet" />
     <link href="administrador.css" rel="stylesheet" />
   </head>
   
@@ -15,11 +16,8 @@
       <aside class="sidebar">
       
         <!--Imagen del logotipo-->
-        <img
-          class="logo-image"
-          src="Imagenes/Logotipo_del_chef_Hot_Doger.png"
-          alt="Logotipo de Hot Dogger"
-        />
+        <a class="marca" href="administrador.html">HOTDOGER<span>.</span></a>
+        <p class="marca-sub">Panel de administración</p>
         
         <!-- Contenedor de la vara de navegación-->
         <nav class="nav">
@@ -40,7 +38,7 @@
         </nav>
         
         <!--Boton de cerrar sesión en la varra de navegasión-->
-        <form class="logout-form" action="../Index/index.html" method="get">
+        <form class="logout-form" action="login_administrador.html" method="get">
           <button class="logout" type="submit">
             ⏻ Cerrar Sesi&oacute;n
           </button>
@@ -271,31 +269,31 @@
 
           <div class="quick-grid">
             <div class="quick">
-              <div class="ico"></div>
+              <div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 19v-1.5a3.5 3.5 0 0 0-3.5-3.5h-3A3.5 3.5 0 0 0 6 17.5V19"/><circle cx="11" cy="8" r="3"/></svg></div>
               <h3>Gesti&oacute;n de Usuarios</h3>
               <p>Lista de usuarios</p>
             </div>
 
             <div class="quick">
-              <div class="ico"></div>
+              <div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8l8-4 8 4v8l-8 4-8-4z"/><path d="M4 8l8 4 8-4M12 12v8"/></svg></div>
               <h3>Gesti&oacute;n de Productos</h3>
               <p>Cat&aacute;logo de productos</p>
             </div>
             
             <div class="quick">
-              <div class="ico"></div>
+              <div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></div>
               <h3>Gesti&oacute;n de Inventario</h3>
               <p>Inventario actual</p>
             </div>
             
             <div class="quick">
-              <div class="ico"></div>
+              <div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4h8l1 3H7z"/><path d="M6 7h12v13H6z"/><path d="M9.5 12h5M9.5 16h5"/></svg></div>
               <h3>Gesti&oacute;n de Pedidos</h3>
               <p>Pedidos activos</p>
             </div>
             
             <div class="quick">
-              <div class="ico"></div>
+              <div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19V9M12 19V5M19 19v-7"/></svg></div>
               <h3>Gesti&oacute;n de Reportes</h3>
               <p>Reportes de ventas</p>
             </div>
