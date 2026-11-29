@@ -19,7 +19,7 @@
             <li><a href="#menu">menú</a></li>
             <li><a href="#promociones">combos</a></li>
             <li><a href="#historial">mis pedidos</a></li>
-            <li><a href="#pedido">mi pedido (<span id="contador">0</span>)</a></li>
+            <li><a href="#pedido">pedir</a></li>
             <li><a href="../Index/index.html">cerrar sesión</a></li>
         </ul>
     </nav>
@@ -27,8 +27,8 @@
 
 <section id="mi-cuenta">
     <div class="titulo-bloque">
-        <p class="subtitulo">BIENVENIDO DE NUEVO</p>
-        <h2>HOLA, <span>CLIENTE</span></h2>
+        <p class="subtitulo">Bienvenido de nuevo</p>
+        <h2>Hola, <span>cliente</span></h2>
         <p>Esto es lo que tienes en tu cuenta (datos de ejemplo).</p>
     </div>
 
@@ -54,9 +54,9 @@
 
 <section id="menu">
     <div class="menu-titulo">
-        <p class="subtitulo">ARMA TU PEDIDO</p>
-        <h2>NUESTRO <span>MENÚ</span></h2>
-        <p>Elige lo que se te antoje y agrégalo a tu pedido.</p>
+        <p class="subtitulo">Arma tu pedido</p>
+        <h2>Nuestro <span>menú</span></h2>
+        <p>Elige lo que se te antoje y pídelo por WhatsApp.</p>
     </div>
 
     <div class="menu-productos">
@@ -65,29 +65,29 @@
             <h3>Hamburguesa clásica</h3>
             <p>Carne artesanal, queso, tomate, lechuga y cebolla caramelizada.</p>
             <h4>$8.000</h4>
-            <button class="btn-agregar" data-nombre="Hamburguesa clásica" data-precio="8000">AGREGAR</button>
+            <a class="btn-agregar" href="https://wa.me/?text=Hola%20Hotdoger,%20quiero%20pedir:%20Hamburguesa%20clásica" target="_blank" rel="noopener">Pedir</a>
         </div>
         <div class="producto">
             <img src="../Index/imagenes/perro.png" alt="Perro caliente">
             <h3>Perro caliente</h3>
             <p>Salchicha Porchi, queso, papa ripio y cebolla.</p>
             <h4>$8.000</h4>
-            <button class="btn-agregar" data-nombre="Perro caliente" data-precio="8000">AGREGAR</button>
+            <a class="btn-agregar" href="https://wa.me/?text=Hola%20Hotdoger,%20quiero%20pedir:%20Perro%20caliente" target="_blank" rel="noopener">Pedir</a>
         </div>
         <div class="producto">
             <img src="../Index/imagenes/salchipapa.png" alt="Salchipapa">
             <h3>Salchipapa</h3>
             <p>Papas, salchicha, queso gratinado y maicitos.</p>
             <h4>$15.000</h4>
-            <button class="btn-agregar" data-nombre="Salchipapa" data-precio="15000">AGREGAR</button>
+            <a class="btn-agregar" href="https://wa.me/?text=Hola%20Hotdoger,%20quiero%20pedir:%20Salchipapa" target="_blank" rel="noopener">Pedir</a>
         </div>
     </div>
 </section>
 
 <section id="promociones">
     <div class="promociones-titulo">
-        <p class="subtitulo">NO TE QUEDES CON EL ANTOJO</p>
-        <h2>COMBOS QUE TE <span>ENCANTARÁN</span></h2>
+        <p class="subtitulo">No te quedes con el antojo</p>
+        <h2>Combos que te <span>encantarán</span></h2>
         <p>Tus productos favoritos acompañados de unas deliciosas papas.</p>
     </div>
 
@@ -96,44 +96,37 @@
             <h3>COMBO CLÁSICO</h3>
             <p>Hamburguesa clásica + papas</p>
             <h4>$13.500</h4>
-            <button class="btn-agregar" data-nombre="Combo clásico" data-precio="13500">AGREGAR</button>
+            <a class="btn-agregar" href="https://wa.me/?text=Hola%20Hotdoger,%20quiero%20pedir:%20Combo%20clásico" target="_blank" rel="noopener">Pedir</a>
         </div>
         <div class="promo">
             <h3>COMBO HOTDOGER</h3>
             <p>Perro caliente + papas</p>
             <h4>$13.000</h4>
-            <button class="btn-agregar" data-nombre="Combo Hotdoger" data-precio="13000">AGREGAR</button>
+            <a class="btn-agregar" href="https://wa.me/?text=Hola%20Hotdoger,%20quiero%20pedir:%20Combo%20Hotdoger" target="_blank" rel="noopener">Pedir</a>
         </div>
         <div class="promo">
             <h3>COMBO PATACÓN</h3>
             <p>Hamburguesa de patacón + papas</p>
             <h4>$14.500</h4>
-            <button class="btn-agregar" data-nombre="Combo patacón" data-precio="14500">AGREGAR</button>
+            <a class="btn-agregar" href="https://wa.me/?text=Hola%20Hotdoger,%20quiero%20pedir:%20Combo%20patacón" target="_blank" rel="noopener">Pedir</a>
         </div>
     </div>
 </section>
 
 <section id="pedido">
     <div class="titulo-bloque">
-        <p class="subtitulo">CASI LISTO</p>
-        <h2>MI <span>PEDIDO</span></h2>
+        <p class="subtitulo">Casi listo</p>
+        <h2>Haz tu <span>pedido</span></h2>
+        <p>Escríbenos por WhatsApp con lo que quieras pedir y te lo confirmamos.</p>
     </div>
 
-    <div class="carrito">
-        <p id="vacio" class="vacio">Aún no has agregado nada. ¡Elige algo del menú!</p>
-        <ul id="lista-pedido"></ul>
-        <p class="total">Total: <span id="total">$0</span></p>
-        <div class="acciones-pedido">
-            <button id="vaciar" class="btn-secundario">VACIAR PEDIDO</button>
-            <a id="enviar" href="#" target="_blank" rel="noopener" class="btn-principal">PEDIR POR WHATSAPP</a>
-        </div>
-    </div>
+    <a href="https://wa.me/?text=Hola%20Hotdoger,%20quiero%20hacer%20un%20pedido" target="_blank" rel="noopener" class="btn-principal">Pedir por WhatsApp</a>
 </section>
 
 <section id="beneficios-clientes">
     <div class="titulo-bloque">
-        <p class="subtitulo">SOLO PARA REGISTRADOS</p>
-        <h2>BENEFICIOS <span>EXCLUSIVOS</span></h2>
+        <p class="subtitulo">Solo para registrados</p>
+        <h2>Beneficios <span>exclusivos</span></h2>
         <p>Por ser parte de la familia Hotdoger.</p>
     </div>
 
@@ -155,8 +148,8 @@
 
 <section id="historial">
     <div class="titulo-bloque">
-        <p class="subtitulo">TUS ANTOJOS</p>
-        <h2>ÚLTIMOS <span>PEDIDOS</span></h2>
+        <p class="subtitulo">Tus antojos</p>
+        <h2>Últimos <span>pedidos</span></h2>
     </div>
 
     <div class="caja-tabla">
@@ -172,22 +165,37 @@
         </table>
     </div>
 
-    <a href="#menu" class="btn-principal">PEDIR DE NUEVO</a>
+    <a href="#menu" class="btn-principal">Pedir de nuevo</a>
 </section>
 
-<footer>
-    <div class="footer-contenido">
-        <h2>HOTDOGER<span>.</span></h2>
-        <p>Que no te lo cuenten, ven y disfruta.</p>
-        <div class="footer-redes">
-            <a href="https://www.instagram.com/hotdoger_iba/" target="_blank">Instagram</a>
-            <a href="../Index/index.html#contacto">Contacto</a>
-            <a href="#mi-cuenta">Volver arriba</a>
+<footer class="pie">
+    <div class="pie-grid">
+        <div>
+            <h2>HOTDOGER<span>.</span></h2>
+            <p>Que no te lo cuenten, ven y disfruta.</p>
         </div>
-        <p class="copyright">© 2026 Hotdoger. Todos los derechos reservados.</p>
+        <div>
+            <h5>Enlaces</h5>
+            <ul>
+                <li><a href="#mi-cuenta">Mi cuenta</a></li>
+                <li><a href="#menu">Menú</a></li>
+                <li><a href="#historial">Mis pedidos</a></li>
+                <li><a href="https://www.instagram.com/hotdoger_iba/" target="_blank" rel="noopener">Instagram</a></li>
+            </ul>
+        </div>
+        <div>
+            <h5>Contacto</h5>
+            <ul>
+                <li>Calle 14 #5-08, Ibagué</li>
+                <li>Lunes a sábado, 4:00 p.m. - 8:00 p.m.</li>
+            </ul>
+        </div>
+    </div>
+    <div class="pie-linea">
+        <span>© 2026 Hotdoger. Todos los derechos reservados.</span>
+        <a href="#mi-cuenta">Volver arriba ↑</a>
     </div>
 </footer>
 
-<script src="pedido.js"></script>
 </body>
 </html>
