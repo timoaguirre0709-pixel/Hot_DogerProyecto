@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iniciar sesión | Hotdoger</title>
+    <link rel="stylesheet" href="../Index/estilos.css">
+    <link rel="stylesheet" href="clientes.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <div class="logo">
+            <h1><a href="../Index/index.html#inicio">HOTDOGER<span>.</span></a></h1>
+        </div>
+        <ul class="nav-links">
+            <li><a href="../Index/index.html#inicio">inicio</a></li>
+            <li><a href="../Index/index.html#menu">menú</a></li>
+            <li><a href="../Index/index.html#contacto">contacto</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section id="acceso">
+    <div class="acceso-texto">
+        <p class="subtitulo">BIENVENIDO A LA FAMILIA</p>
+        <h2>INICIA SESIÓN Y <span>PIDE YA</span></h2>
+        <p class="descripcion">
+            Arma tu pedido, acumula puntos y consulta tus compras anteriores.
+        </p>
+    </div>
+
+    <form class="formulario-acceso" action="clientes.html" method="get">
+        <h3>Acceso de clientes</h3>
+        <p>Ingresa con tu correo para continuar.</p>
+
+        <label for="email">Correo electrónico</label>
+        <input id="email" type="email" placeholder="cliente@correo.com" autocomplete="username" required>
+
+        <label for="password">Contraseña</label>
+        <input id="password" type="password" placeholder="Tu contraseña" autocomplete="current-password" required>
+
+        <div class="fila-opciones">
+            <label class="recordar"><input type="checkbox"> Recordarme</label>
+            <a href="../Index/index.html#contacto">¿Olvidaste tu contraseña?</a>
+        </div>
+
+        <button type="submit" class="btn-principal">INICIAR SESIÓN</button>
+
+        <p class="nota-registro">¿Eres administrador? <a href="../Administrador/login_administrador.html">Entra aquí</a></p>
+        <p class="nota-registro"><a href="../Index/index.html">← Volver al inicio</a></p>
+    </form>
+</section>
+
+</body>
+</html>

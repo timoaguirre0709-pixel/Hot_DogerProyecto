@@ -4,23 +4,23 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mi cuenta | Hotdoger</title>
-    <link rel="stylesheet" href="../index/css_index/estilos.css">
-    <link rel="stylesheet" href="css/clientes.css">
+    <link rel="stylesheet" href="../Index/estilos.css">
+    <link rel="stylesheet" href="clientes.css">
 </head>
 <body>
 
 <header>
     <nav class="navbar">
         <div class="logo">
-            <h1><a href="../index/index.html#inicio"><img src="../index/imagenes/logo.png" alt="Hotdoger - Sabor que te hace volver"></a></h1>
+            <h1><a href="../Index/index.html#inicio">HOTDOGER<span>.</span></a></h1>
         </div>
         <ul class="nav-links">
             <li><a href="#mi-cuenta" class="activo">mi cuenta</a></li>
             <li><a href="#menu">menú</a></li>
             <li><a href="#promociones">combos</a></li>
             <li><a href="#historial">mis pedidos</a></li>
-            <li><a href="#pedido">mi pedido (<span id="contador">0</span>)</a></li>
-            <li><a href="iniciar_sesion.html">cerrar sesión</a></li>
+            <li><a href="#pedido">pedir</a></li>
+            <li><a href="../Index/index.html">cerrar sesión</a></li>
         </ul>
     </nav>
 </header>
@@ -45,8 +45,8 @@
         </div>
         <div class="dato">
             <h4>80</h4>
-            <h3>Puntos para tu premio</h3>
-            <div class="barra"><div class="barra-avance"></div></div>
+            <h3>Puntos que te faltan</h3>
+            <div class="barra"><div class="barra-avance" style="width:60%"></div></div>
             <p>A 200 puntos, un perro caliente gratis.</p>
         </div>
     </div>
@@ -56,30 +56,30 @@
     <div class="menu-titulo">
         <p class="subtitulo">ARMA TU PEDIDO</p>
         <h2>NUESTRO <span>MENÚ</span></h2>
-        <p>Elige lo que se te antoje y agrégalo a tu pedido.</p>
+        <p>Elige lo que se te antoje y pídelo por WhatsApp.</p>
     </div>
 
     <div class="menu-productos">
         <div class="producto">
-            <img src="../index/imagenes/hamburguesa 1.png" alt="Hamburguesa clásica">
+            <img src="../Index/imagenes/hamburguesa 1.png" alt="Hamburguesa clásica">
             <h3>Hamburguesa clásica</h3>
             <p>Carne artesanal, queso, tomate, lechuga y cebolla caramelizada.</p>
             <h4>$8.000</h4>
-            <button class="btn-agregar" data-nombre="Hamburguesa clásica" data-precio="8000">AGREGAR</button>
+            <a class="btn-agregar" href="https://wa.me/?text=Hola%20Hotdoger,%20quiero%20pedir:%20Hamburguesa%20clásica" target="_blank" rel="noopener">PEDIR</a>
         </div>
         <div class="producto">
-            <img src="../index/imagenes/perro.png" alt="Perro caliente">
+            <img src="../Index/imagenes/perro.png" alt="Perro caliente">
             <h3>Perro caliente</h3>
             <p>Salchicha Porchi, queso, papa ripio y cebolla.</p>
             <h4>$8.000</h4>
-            <button class="btn-agregar" data-nombre="Perro caliente" data-precio="8000">AGREGAR</button>
+            <a class="btn-agregar" href="https://wa.me/?text=Hola%20Hotdoger,%20quiero%20pedir:%20Perro%20caliente" target="_blank" rel="noopener">PEDIR</a>
         </div>
         <div class="producto">
-            <img src="../index/imagenes/salchipapa.png" alt="Salchipapa">
+            <img src="../Index/imagenes/salchipapa.png" alt="Salchipapa">
             <h3>Salchipapa</h3>
             <p>Papas, salchicha, queso gratinado y maicitos.</p>
             <h4>$15.000</h4>
-            <button class="btn-agregar" data-nombre="Salchipapa" data-precio="15000">AGREGAR</button>
+            <a class="btn-agregar" href="https://wa.me/?text=Hola%20Hotdoger,%20quiero%20pedir:%20Salchipapa" target="_blank" rel="noopener">PEDIR</a>
         </div>
     </div>
 </section>
@@ -96,19 +96,19 @@
             <h3>COMBO CLÁSICO</h3>
             <p>Hamburguesa clásica + papas</p>
             <h4>$13.500</h4>
-            <button class="btn-agregar" data-nombre="Combo clásico" data-precio="13500">AGREGAR</button>
+            <a class="btn-agregar" href="https://wa.me/?text=Hola%20Hotdoger,%20quiero%20pedir:%20Combo%20clásico" target="_blank" rel="noopener">PEDIR</a>
         </div>
         <div class="promo">
             <h3>COMBO HOTDOGER</h3>
             <p>Perro caliente + papas</p>
             <h4>$13.000</h4>
-            <button class="btn-agregar" data-nombre="Combo Hotdoger" data-precio="13000">AGREGAR</button>
+            <a class="btn-agregar" href="https://wa.me/?text=Hola%20Hotdoger,%20quiero%20pedir:%20Combo%20Hotdoger" target="_blank" rel="noopener">PEDIR</a>
         </div>
         <div class="promo">
             <h3>COMBO PATACÓN</h3>
             <p>Hamburguesa de patacón + papas</p>
             <h4>$14.500</h4>
-            <button class="btn-agregar" data-nombre="Combo patacón" data-precio="14500">AGREGAR</button>
+            <a class="btn-agregar" href="https://wa.me/?text=Hola%20Hotdoger,%20quiero%20pedir:%20Combo%20patacón" target="_blank" rel="noopener">PEDIR</a>
         </div>
     </div>
 </section>
@@ -116,18 +116,11 @@
 <section id="pedido">
     <div class="titulo-bloque">
         <p class="subtitulo">CASI LISTO</p>
-        <h2>MI <span>PEDIDO</span></h2>
+        <h2>HAZ TU <span>PEDIDO</span></h2>
+        <p>Escríbenos por WhatsApp con lo que quieras pedir y te lo confirmamos.</p>
     </div>
 
-    <div class="carrito">
-        <p id="vacio" class="vacio">Aún no has agregado nada. ¡Elige algo del menú!</p>
-        <ul id="lista-pedido"></ul>
-        <p class="total">Total: <span id="total">$0</span></p>
-        <div class="acciones-pedido">
-            <button id="vaciar" class="btn-secundario">VACIAR PEDIDO</button>
-            <a id="enviar" href="https://wa.me/" target="_blank" class="btn-principal">PEDIR POR WHATSAPP</a>
-        </div>
-    </div>
+    <a href="https://wa.me/?text=Hola%20Hotdoger,%20quiero%20hacer%20un%20pedido" target="_blank" rel="noopener" class="btn-principal">PEDIR POR WHATSAPP</a>
 </section>
 
 <section id="beneficios-clientes">
@@ -177,17 +170,16 @@
 
 <footer>
     <div class="footer-contenido">
-        <img src="../index/imagenes/logo.png" alt="Hotdoger" class="footer-logo">
+        <h2>HOTDOGER<span>.</span></h2>
         <p>Que no te lo cuenten, ven y disfruta.</p>
         <div class="footer-redes">
             <a href="https://www.instagram.com/hotdoger_iba/" target="_blank">Instagram</a>
-            <a href="../index/index.html#contacto">Contacto</a>
+            <a href="../Index/index.html#contacto">Contacto</a>
             <a href="#mi-cuenta">Volver arriba</a>
         </div>
         <p class="copyright">© 2026 Hotdoger. Todos los derechos reservados.</p>
     </div>
 </footer>
 
-<script src="js/pedido.js"></script>
 </body>
 </html>
