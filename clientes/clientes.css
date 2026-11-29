@@ -420,3 +420,7 @@ tbody tr:nth-child(even) {
         justify-content: center;
     }
 }
+
+a.btn-agregar {
+    display: inline-block;
+}
