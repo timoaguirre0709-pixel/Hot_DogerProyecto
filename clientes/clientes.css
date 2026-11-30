@@ -195,7 +195,62 @@ header.con-sombra { box-shadow: 0 8px 24px rgba(0, 0, 0, .45); }
 }
 .aviso.visible { opacity: 1; transform: none; }
 
-/* ---------- Inicio de sesión ---------- */
+/* ---------- Pantalla de inicio de sesión (diseño) ---------- */
+.acceso {
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+    padding: 130px 8% 70px;
+    background: var(--bg);
+}
+.acceso-texto h2 { font-size: clamp(36px, 5vw, 56px); line-height: 1.1; margin: 10px 0 18px; }
+.acceso-texto h2 span { color: var(--naranja); }
+.acceso-texto .descripcion { color: var(--suave); max-width: 460px; line-height: 1.6; }
+
+.formulario-acceso {
+    width: 100%; max-width: 460px; justify-self: end;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radio);
+    padding: 36px 32px;
+}
+.formulario-acceso h3 { font-size: 26px; margin-bottom: 6px; }
+.formulario-acceso h3 + p { color: var(--suave); font-size: 14px; margin-bottom: 22px; }
+.formulario-acceso label { display: block; font-size: 13px; color: #cfc9c1; margin: 16px 0 8px; }
+
+.formulario-acceso input[type="email"],
+.formulario-acceso input[type="password"] {
+    width: 100%; padding: 14px 16px; background: var(--bg); color: var(--texto);
+    border: 1px solid var(--line); border-radius: 10px; font: inherit;
+    transition: border-color .2s, box-shadow .2s;
+}
+.formulario-acceso input:focus {
+    outline: none; border-color: var(--naranja); box-shadow: 0 0 0 3px var(--naranja-suave);
+}
+
+.fila-opciones {
+    display: flex; justify-content: space-between; align-items: center;
+    flex-wrap: wrap; gap: 8px; margin: 16px 0 22px; font-size: 13px;
+}
+.formulario-acceso .recordar { display: inline-flex; align-items: center; gap: 8px; margin: 0; cursor: pointer; }
+.formulario-acceso .recordar input { accent-color: var(--naranja); }
+.fila-opciones a { color: var(--naranja); }
+.fila-opciones a:hover { color: var(--naranja-claro); }
+
+.formulario-acceso .btn-principal { width: 100%; }
+.nota-registro { text-align: center; margin-top: 18px; font-size: 13px; }
+.nota-registro a { color: var(--suave); }
+.nota-registro a:hover { color: var(--naranja); }
+
+@media (max-width: 900px) {
+    .acceso { grid-template-columns: 1fr; gap: 30px; padding-top: 110px; text-align: center; }
+    .acceso-texto .descripcion { margin: 0 auto; }
+    .formulario-acceso { justify-self: center; }
+}
+
+/* ---------- Inicio de sesión (efectos del JS) ---------- */
 .campo-clave { position: relative; }
 .formulario-acceso input[type="text"] {
     width: 100%; padding: 14px 16px; background: var(--bg); color: var(--texto);
