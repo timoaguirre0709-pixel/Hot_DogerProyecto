@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Acceso administrador | Hotdoger</title>
+  <link rel="stylesheet" href="../Index/estilos.css">
+</head>
+<body>
+
+<header>
+  <nav class="navbar">
+    <div class="logo">
+      <h1>HOTDOGER<span>.</span></h1>
+    </div>
+    <ul class="nav-links">
+      <li><span class="etiqueta-admin">Portal de administración</span></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="acceso">
+  <div class="acceso-texto">
+    <img src="Imagenes/Logotipo_del_chef_Hot_Doger.png" alt="Hot Doger. Sabor que te hace volver">
+    <p class="subtitulo">Portal de administración</p>
+    <h2>Tu negocio, <span>bajo control</span></h2>
+    <p>Administra pedidos, productos e inventario desde un solo lugar.</p>
+  </div>
+
+  <form class="formulario-acceso" action="administrador.html" method="get">
+    <h3>Acceso de administrador</h3>
+    <p>Ingresa con tu cuenta para continuar.</p>
+
+    <label for="email">Correo electrónico</label>
+    <input id="email" type="email" placeholder="admin@hotdoger.com" autocomplete="username" required>
+
+    <label for="password">Contraseña</label>
+    <input id="password" type="password" placeholder="Escribe tu contraseña" autocomplete="current-password" required>
+
+    <div class="fila-opciones">
+      <label class="recordar"><input type="checkbox"> Recordarme</label>
+      <a href="#">¿Olvidaste tu contraseña?</a>
+    </div>
+
+    <button type="submit" class="btn-principal">Iniciar sesión</button>
+
+    <p class="nota-registro">Acceso exclusivo para personal autorizado.</p>
+  </form>
+</section>
+
+</body>
+</html>
