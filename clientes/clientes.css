@@ -57,11 +57,7 @@
 }
 
 /* ---------- Fondos de sección ---------- */
-#mi-cuenta {
-    background:
-        linear-gradient(rgba(17, 17, 17, .85), rgba(17, 17, 17, .94)),
-        url("imagenes/hamburguesa-ingredientes.jpeg") center / cover no-repeat;
-}
+#mi-cuenta { background: var(--bg); }
 #menu { background: var(--bg-2); }
 #promociones { background: var(--bg); }
 #pedido { background: var(--bg-2); text-align: center; }
@@ -86,6 +82,17 @@
 #promociones .titulo-bloque .subtitulo { margin-bottom: 15px; }
 
 /* ---------- Imágenes del área de clientes ---------- */
+
+/* Las imágenes del menú empiezan con opacity: 0 en estilos.css y solo se
+   muestran cuando animaciones.js les agrega la clase "imagen-cargada".
+   Esta página no usa ese script, así que se fuerza que sean visibles. */
+.producto img,
+.promo img,
+.imagen-pedido {
+    opacity: 1 !important;
+    visibility: visible !important;
+}
+
 
 /* Fotos de los combos: todas con el mismo tamaño y proporción */
 .promo > img {
