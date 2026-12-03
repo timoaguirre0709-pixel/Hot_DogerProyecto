@@ -57,7 +57,11 @@
 }
 
 /* ---------- Fondos de sección ---------- */
-#mi-cuenta { background: var(--bg); }
+#mi-cuenta {
+    background:
+        linear-gradient(rgba(17, 17, 17, .85), rgba(17, 17, 17, .94)),
+        url("imagenes/hamburguesa-ingredientes.jpeg") center / cover no-repeat;
+}
 #menu { background: var(--bg-2); }
 #promociones { background: var(--bg); }
 #pedido { background: var(--bg-2); text-align: center; }
@@ -80,6 +84,38 @@
 #historial .titulo-bloque .subtitulo,
 #menu .titulo-bloque .subtitulo,
 #promociones .titulo-bloque .subtitulo { margin-bottom: 15px; }
+
+/* ---------- Imágenes del área de clientes ---------- */
+
+/* Fotos de los combos: todas con el mismo tamaño y proporción */
+.promo > img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 10px;
+    margin: 0 0 18px;
+}
+
+/* Imagen de la sección "Haz tu pedido" */
+.imagen-pedido {
+    display: block;
+    width: 100%;
+    max-width: 420px;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    object-position: center;
+    margin: 0 auto 30px;
+    border-radius: var(--radio);
+    border: 1px solid var(--line);
+    box-shadow: 0 15px 35px rgba(255, 140, 0, .15);
+}
+
+@media (max-width: 600px) {
+    .promo > img { aspect-ratio: 16 / 10; }
+    .imagen-pedido { max-width: 100%; }
+}
 
 /* ---------- Datos de la cuenta ---------- */
 .tarjetas-cuenta {
@@ -248,6 +284,7 @@ header.con-sombra { box-shadow: 0 8px 24px rgba(0, 0, 0, .45); }
 
 /* =====================================================
    PANTALLA DE INICIO DE SESIÓN
+   ===================================================== */
 .acceso {
     min-height: calc(100vh - 78px);
     display: grid;
