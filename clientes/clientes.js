@@ -100,7 +100,7 @@
         const subtitulo = document.querySelector('#mi-cuenta .subtitulo');
         if (subtitulo) {
             const hora = new Date().getHours();
-            const momento = hora < 12 ? 'Buenos días' : hora < 19 ? 'Buenas tardes' : 'Buenas noches';
+            const momento = hora < 12 ? 'Buenos días' : hora < 14 ? 'Buenas tardes' : 'Buenas noches';
             subtitulo.textContent = momento + ' · bienvenido de nuevo';
         }
     })();
